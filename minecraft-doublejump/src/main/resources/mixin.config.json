@@ -1,0 +1,9 @@
+# Optional: Specify package to scan, will default to finder if unspecified or null
+package = com.example.doublejump.mixin
+
+# Required: Specify a selector for which environments the mixins should be applied in.
+# Available selectors are 'server', 'client' and 'data'. If not specified it defaults to all of them.
+# Specifying 'all' as the selector will enable mixin processing on all sides.
+server = false
+client = true
+data = false

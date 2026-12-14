@@ -1,0 +1,10 @@
+{
+    "type": 3,
+    "minClientVersion": 21080,
+    "license": "MIT",
+    "cdeb": {
+        "name": "Double Jump Mod",
+        "description": "Adds double jumping ability to players in Minecraft.",
+        "version": 460
+    }
+}

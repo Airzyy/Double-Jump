@@ -1,0 +1,44 @@
+plugins {
+    id 'java'
+    id 'eclipse'
+    id 'idea'
+    id 'com.modrinth.minotaur' version '2.0.4359'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+    mavenCentral()
+    maven { url "https://maven.neoforged.net" }
+    maven { url "https://repo.spongepowered.org/maven" }
+}
+
+dependencies {
+    compileOnly("org.neoforged:neoforge:$neoforge_version")
+    implementation("org.jetbrains:annotations:24.1.0")
+}
+
+java {
+    sourceSets {
+        main {
+            resources.srcDir("src/main/resources")
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// Modrinth upload configuration
+modrinth {
+    tokens.projectToken.set("")  // Set your token after creation
+    changelog.set("Adds double jumping ability to players!")
+    versionNumber.set("1.0.0")
+    versionType.set("alpha")
+    projectId.set("")  // Will be filled in after publishing
+
+}

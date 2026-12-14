@@ -1,0 +1,4 @@
+"minecraft_doublejump": {
+    "double_jump.tooltip": "Double Jump enabled",
+    "double_jump.disabled.message": "Double jump on cooldown"
+}

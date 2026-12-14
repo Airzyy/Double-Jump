@@ -1,0 +1,15 @@
+# This is an authentication token obtained from Modrinth at https://modrinth.com/tokens after creating a project with an empty name
+authToken = ""
+
+# The base mod identifier, unique for each mod across all versions
+modId = "minecraft-doublejump"
+
+# Specify the authors of the mod (separate by commas)
+authors = "Example Author"
+
+# This is the description displayed in Forge Mod Loader
+license = "MIT"
+
+# This specifies which files can be shipped within a modpack and which need to be extracted
+[[accessWidening]]
+paths = ["src/main/java/com/example/doublejump/**"]
